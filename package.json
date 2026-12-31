@@ -1,0 +1,9 @@
+{
+  "name": "gsc-quick-wins",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Find low-CTR titles and near-top rankings in a Search Console export.",
+  "license": "MIT",
+  "scripts": { "test": "node --test" },
+  "engines": { "node": ">=20" }
+}

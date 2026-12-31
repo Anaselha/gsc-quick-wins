@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>GSC Quick Wins</title>
+<meta name="description" content="Find the searches you can win back">
+<script>try { document.documentElement.dataset.mode = localStorage.getItem('mode') || ''; } catch { /* storage is blocked */ }</script>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="bar">
+<p class="name"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5L21 21M7.5 12l2.2-2.6 2 1.8L14 8.5"/></svg>GSC Quick Wins</p>
+<div id="mode" class="seg" role="group" aria-label="Colours"></div>
+<button class="btn main" id="export" data-icon="download">Export</button>
+</header>
+<main>
+<section class="open">
+<div class="top"><h1>Find the searches you can win back</h1><div class="links"><button class="link" id="example">Load example</button><button class="link" id="clear">Clear</button></div></div>
+<div class="labels"><label for="data">Search Console export</label><button class="link" id="open">Open a file</button></div>
+<textarea id="data" rows="7" spellcheck="false" placeholder="Paste Queries.csv or Pages.csv, with clicks, impressions and position"></textarea>
+<div id="error"></div>
+<div class="opts">
+<div><label for="brand">Brand words to leave out <span class="note">separated by commas</span></label><input id="brand" placeholder="my brand, mybrand"></div>
+<div><label for="min">Minimum impressions</label><input id="min" inputmode="numeric"></div>
+</div>
+</section>
+<section class="sec" id="result"></section>
+</main>
+<script src="ui.js"></script>
+<script src="core.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
